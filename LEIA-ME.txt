@@ -1,0 +1,16 @@
+Duck Life 9: The Flock - Tradução PT-BR
+=======================================
+
+1. Feche o jogo.
+2. Execute Instalar-DuckLife9-PTBR.exe e escolha 1 (Instalar). Leva alguns minutos.
+3. Abra o jogo pela Steam.
+
+Para desfazer: rode de novo e escolha 2 (Restaurar).
+O instalador guarda os originais (cerca de 1,1 GB) na pasta do jogo.
+
+O .exe não é assinado; se o Windows avisar, clique em "Mais informações" >
+"Executar assim mesmo". O código-fonte está em
+https://github.com/kaua0f0m/duck-life-9-ptbr
+
+Tradução de fãs, sem fins lucrativos e sem vínculo com a Wix Games.
+Feita por IA (Claude Code) com revisão de kaua0f0m.
